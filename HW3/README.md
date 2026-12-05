@@ -54,7 +54,7 @@ HW3_Wine_final/
 │   ├── main.pdf               artigo compilado
 │   ├── tab_*.tex              tabelas geradas pelo script
 │   └── figuras/               figuras geradas pelo script
-├── entregas_individuais/      código original do integrante 3 (KNN/SVM)
+├── entregas_individuais/      código (KNN/SVM)
 ├── AI_LOG.md                  registro de uso de IA (prompts e respostas)
 ├── ai_transcricoes/           transcrições completas das conversas com IA
 ├── requirements.txt
