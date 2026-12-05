@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "n": 6497,
+  "n_treino": 5198,
+  "n_teste": 1299,
+  "grupos_total": 5318,
+  "grupos_teste": 1063,
+  "linhas_repetidas_alem_da_primeira": 1179,
+  "sha256": {
+    "winequality-red.csv": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "winequality-white.csv": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  },
+  "sklearn": "1.9.1",
+  "n_bootstrap": 5000,
+  "modelos": {
+    "Logistica": {
+      "parametros": {
+        "model__C": 1,
+        "select__k": 11
+      },
+      "f1_macro_cv": 0.5506122806746543,
+      "f1_macro_cv_dp": 0.020113156568288597,
+      "acuracia_cv": 0.5829194121566595,
+      "acuracia_cv_dp": 0.018088431194922358,
+      "acuracia_treino": 0.5869565217391305,
+      "preditores": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ]
+    },
+    "KNN": {
+      "parametros": {
+        "model__n_neighbors": 25,
+        "model__weights": "distance"
+      },
+      "f1_macro_cv": 0.590010464937477,
+      "f1_macro_cv_dp": 0.02866113804166719,
+      "acuracia_cv": 0.6019652772636411,
+      "acuracia_cv_dp": 0.023969416774698958,
+      "acuracia_treino": 1.0
+    },
+    "SVM-RBF": {
+      "parametros": {
+        "model__C": 10,
+        "model__gamma": "scale"
+      },
+      "f1_macro_cv": 0.5875026338490528,
+      "f1_macro_cv_dp": 0.02065982608069849,
+      "acuracia_cv": 0.6054223735840676,
+      "acuracia_cv_dp": 0.01669164368567945,
+      "acuracia_treino": 0.7316275490573297
+    }
+  }
+}

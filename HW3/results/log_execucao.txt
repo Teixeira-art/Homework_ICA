@@ -1,0 +1,19 @@
+Ajustando Logistica...
+  {'model__C': 1, 'select__k': 11}  F1m CV=0.5506
+Ajustando KNN...
+  {'model__n_neighbors': 25, 'model__weights': 'distance'}  F1m CV=0.5900
+Ajustando SVM-RBF...
+  {'model__C': 10, 'model__gamma': 'scale'}  F1m CV=0.5875
+     modelo  acuracia  f1_macro  acuracia_balanceada  kappa_quadratico  acertos
+Majoritario  0.436490  0.202572             0.333333          0.000000      567
+  Logistica  0.560431  0.531513             0.518912          0.484484      728
+        KNN  0.564280  0.548093             0.540059          0.515891      733
+    SVM-RBF  0.587375  0.566074             0.554600          0.541634      763
+ modelo_A modelo_B  A_certo_B_errado  A_errado_B_certo        p   p_holm
+Logistica      KNN               160               165 0.824450 0.824450
+Logistica  SVM-RBF               128               163 0.046063 0.138188
+      KNN  SVM-RBF               100               130 0.055614 0.138188
+ modelo_A modelo_B     delta  ic95_inf  ic95_sup  ic_bonf_inf  ic_bonf_sup  n_grupos
+Logistica      KNN -0.003849 -0.038726  0.030564    -0.045808     0.038865      1063
+Logistica  SVM-RBF -0.026944 -0.061411  0.006270    -0.069011     0.012928      1063
+      KNN  SVM-RBF -0.023095 -0.050528  0.004626    -0.056729     0.011518      1063
